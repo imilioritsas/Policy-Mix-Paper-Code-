@@ -37,7 +37,7 @@ Instructions how to replicate the main results:
  This folder contains all the neccessary R scripts to replicate the analysis, with separate subfiles for the solar and wind models. 
  The policy database is not currently included here to protect the double-blinded review proccess of the paper, but it is available upon request. The relevant policy data used for the analysis are included in the policy_analysis Excel spreadsheets for the respective technologies. 
 * **2.Additional Material**:
-  This folder contains additional sensitivity analysis requested from the reviewers during the fisrt peer review porcess of the paper. The R scripts follow the same logic as the replication code folder, and include additional countries in the analysis. The folder also includes the output fo the model estimations for the solar and wind mdoels separately, and the comparison_test_analysis and the policy_analysis_solar_sensitivity_analysis Excel files include additional sensitivity checks requested from the reviewers. 
+  This folder contains additional sensitivity analysis requested from the reviewers during the first peer review porcess of the paper. The R scripts follow the same logic as the replication code folder, and include additional countries in the analysis. The folder also includes the output fo the model estimations for the solar and wind mdoels separately, and the comparison_test_analysis and the policy_analysis_solar_sensitivity_analysis Excel files include additional sensitivity checks requested from the reviewers. 
 ---
 
 ## Datasets description
