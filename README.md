@@ -110,7 +110,7 @@ solar model:
 
 This project was implemented in R.
 
-* **R version**: 4.3.1
+* **R version**: 4.3.1 (intial version; confirmed compatibility with 4.6.1)
 
 ---
 
